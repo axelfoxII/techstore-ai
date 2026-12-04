@@ -1,0 +1,25 @@
+# Dependencias y artefactos de build
+node_modules/
+dist/
+coverage/
+.angular/
+*.tsbuildinfo
+
+# Entorno y secretos
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operativo / editores
+.DS_Store
+Thumbs.db
+.idea/
+
+# Archivos externos a la línea base documental (T03).
+# Se conservan intactos en disco, pero fuera del control de versiones.
+/Dockerfile
+/2d492933dfee98a294cbed636b7542a3b296cec2.crt
