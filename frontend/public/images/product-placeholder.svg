@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Producto sin fotografía">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#164e63"/>
+      <stop offset="1" stop-color="#0e7490"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <g opacity="0.35" stroke="#334155" stroke-width="1">
+    <path d="M0 80h640M0 160h640M0 240h640M0 320h640"/>
+    <path d="M80 0v400M160 0v400M240 0v400M320 0v400M400 0v400M480 0v400M560 0v400"/>
+  </g>
+  <g transform="translate(320 184)">
+    <rect x="-96" y="-66" width="192" height="120" rx="12" fill="#0b1220" stroke="#38bdf8" stroke-width="4"/>
+    <rect x="-82" y="-52" width="164" height="92" rx="6" fill="url(#screen)"/>
+    <path d="M-58 -18h44M-58 0h84M-58 18h62" stroke="#bae6fd" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+    <path d="M-44 76h88l14 22h-116z" fill="#0b1220" stroke="#38bdf8" stroke-width="4" stroke-linejoin="round"/>
+  </g>
+  <text x="320" y="310" text-anchor="middle" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="22" font-weight="600" fill="#94a3b8">
+    Sin fotografía disponible
+  </text>
+</svg>

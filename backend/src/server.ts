@@ -1,11 +1,12 @@
+import 'dotenv/config';
 import { createApp } from './app.js';
 import { env } from './config/env.js';
 
 const app = createApp();
 
-const server = app.listen(env.PORT, () => {
+const server = app.listen(env.PORT, env.HOST, () => {
   console.log(
-    `[techstore-ai] API escuchando en http://localhost:${env.PORT} (${env.NODE_ENV})`
+    `[techstore-ai] API escuchando en http://${env.HOST}:${env.PORT} (${env.NODE_ENV})`
   );
 });
 

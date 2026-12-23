@@ -1,23 +1,72 @@
 # Dependencias y artefactos de build
 node_modules/
 dist/
+build/
 coverage/
 .angular/
+.next/
+out/
 *.tsbuildinfo
+*.map
 
 # Entorno y secretos
 .env
 .env.*
 !.env.example
+.envrc
+.direnv/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.crt
+*.cer
+*.der
+*.csr
+id_rsa*
+id_ed25519*
+.netrc
+.git-credentials
+.npmrc
+.pypirc
+*.secret
+*.secrets
+secrets/
+.aws/
+.ssh/
 
-# Logs
+# Logs y temporales
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.tmp
+*.temp
+.cache/
+
+# Datos y medios locales
+backend/var/
+*.sqlite
+*.sqlite3
+*.db
+
+# Python (por si el entorno local lo usa)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
 
 # Sistema operativo / editores
 .DS_Store
 Thumbs.db
 .idea/
+.vscode/
+*.swp
+*.swo
 
 # Archivos externos a la línea base documental (T03).
 # Se conservan intactos en disco, pero fuera del control de versiones.

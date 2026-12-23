@@ -1,9 +1,35 @@
 # Infraestructura local — AWS Emulator
 
-Configuración del entorno local del emulador (pendiente de definición).
+Entorno local del MVP. La tabla y el catálogo se aprovisionan con los scripts del backend.
 
-- Endpoint previsto: `https://127.0.0.1:9297`
-- Región prevista: `us-east-1`
+- Endpoint: `https://127.0.0.1:9297`
+- Región: `us-east-1`
 - Certificado local: `%USERPROFILE%\.aws\emulator\9297\ca.pem`
+- Credenciales: `%USERPROFILE%\.aws\emulator\9297\emulator_credentials`
 
-La forma oficial de arranque y las condiciones de licencia/coste deben verificarse antes de su uso (PD-04). No se asume compatibilidad completa con AWS ni con todas las operaciones de DynamoDB.
+## Tabla
+
+| Propiedad | Valor |
+|---|---|
+| Nombre | `TechStoreProducts` |
+| Partición | `id` (String) |
+| GSI | `category-price-index` (`category` String, `price` Number) |
+| Facturación | `PAY_PER_REQUEST` |
+
+## Aprovisionamiento
+
+```bash
+cd backend
+npm run db:setup    # idempotente: crea la tabla si no existe
+npm run db:seed     # carga 24 productos de demostración
+npm run db:verify   # 6 comprobaciones reales contra el emulador
+```
+
+## Condiciones
+
+- Licencia del emulador: CC0-1.0 (código), `vendor/` Apache-2.0.
+- Sin tarifa de servicio adicional; los recursos viven en memoria y se pierden al detener el emulador.
+- Sin SLA publicado. No usar en producción ni con datos reales.
+- Si el emulador se reinicia, repetir `db:setup` y `db:seed`.
+
+Ver `docs/T07_INFORME_IMPLEMENTACION.md` para evidencias.
