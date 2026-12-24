@@ -6,7 +6,8 @@
 **Orden de origen:** ORDEN DE DIRECCIÓN — TECHSTORE FAST-TRACK — INICIO  
 **Naturaleza:** Informe ejecutivo de preparación. No resuelve decisiones, no aprueba R8 y no autoriza ni ejecuta fases.  
 **Estado al emitirse (histórico):** **FAST-TRACK EN MARCHA — PREPARACIÓN Y VERIFICACIÓN INDEPENDIENTE EN CURSO — PENDIENTE DE DECISIONES DEL DIRECTOR Y AUTORIZACIÓN DE M0.**  
-**Actualización de estado (2026-12-21) — trazabilidad:** la preparación y el análisis se conservan como antecedente. Resoluciones registradas en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7: **P1, P2, P3, P4, P8, P9 y P10 APROBADAS**; **PD-01 y PD-02 RATIFICADAS** el 2026-12-21 conforme a `TECHSTORE-UNIVERSAL-CATALOG-PD-01-PD-02-TECHNICAL-PRECISION-01.md`; **R8 PENDIENTE** de verificación independiente y aprobación; **P5a, P5b, P5c, P6, P7, P11 y P12 PENDIENTES**; **M0–M7 NO AUTORIZADAS**. Las menciones de «pendiente» en el cuerpo describen el estado al redactar el informe.
+**Actualización de estado (2026-12-21) — trazabilidad:** la preparación y el análisis se conservan como antecedente. Resoluciones registradas en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7: **P1, P2, P3, P4, P8, P9 y P10 APROBADAS**; **PD-01 y PD-02 RATIFICADAS** el 2026-12-21 conforme a `TECHSTORE-UNIVERSAL-CATALOG-PD-01-PD-02-TECHNICAL-PRECISION-01.md`; **R8 PENDIENTE** de verificación independiente y aprobación; **P5a, P5b, P5c, P6, P7, P11 y P12 PENDIENTES**; **M0–M7 NO AUTORIZADAS**. Las menciones de «pendiente» en el cuerpo describen el estado al redactar el informe.  
+**Actualización de estado (2026-12-23) — aprobación R8:** **R8 APROBADA CON OBSERVACIONES** por el Director, conforme al veredicto independiente de Qwen **CONFORME CON OBSERVACIONES (DOCUMENTAL)** registrado en `TECHSTORE-UNIVERSAL-CATALOG-04-R8-QWEN-INDEPENDENT-AUDIT-REPORT.md` y a la `ORDEN DEL DIRECTOR — FORMALIZACIÓN DE APROBACIÓN R8`. Las observaciones y riesgos **NO DETERMINABLES** permanecen pendientes de comprobación; **M0–M7 siguen NO AUTORIZADAS** y no se declaran implementados ni probados los contratos documentales.
 
 ---
 
@@ -19,6 +20,8 @@
 - **Entrega al revisor:** **NO REALIZADA**; no hay revisor independiente designado en este entorno.
 - **Veredicto:** **PENDIENTE**. No se ha emitido veredicto independiente.
 - **Autoevaluación:** no se presenta la revisión de coherencia del ejecutor como verificación independiente.
+
+**Actualización 2026-12-23:** la verificación independiente R8 fue realizada por Qwen y su informe fue registrado en `TECHSTORE-UNIVERSAL-CATALOG-04-R8-QWEN-INDEPENDENT-AUDIT-REPORT.md`; el Director aprobó R8 como **APROBADA CON OBSERVACIONES** (`TECHSTORE-UNIVERSAL-CATALOG-04-R8-DIRECTOR-APPROVAL-REGISTER.md`). Las líneas anteriores conservan el estado histórico al emitirse el informe.
 
 ### 1.2 Paquete E1–E6 y R8 REVIEW BRIEF preparado para entrega
 
@@ -87,6 +90,15 @@ El revisor deberá verificar, como mínimo:
 4. Si el Director lo autoriza, un equipo/agente separado con contexto limpio podría apoyar la revisión, pero requeriría declaración explícita de independencia y no sustituiría la aprobación del Director.
 5. Registrar el veredicto en el expediente R8 antes de la aprobación del Director.
 
+### 1.6 Resultado de la verificación independiente y aprobación R8 (2026-12-23)
+
+- **Revisor independiente:** Qwen (auditor técnico).
+- **Informe registrado:** `TECHSTORE-UNIVERSAL-CATALOG-04-R8-QWEN-INDEPENDENT-AUDIT-REPORT.md` (SHA-256 `978C9F21A578CCDE5AB730214A07BEE2167938B589F5DD388C9BB3B719EDA8C9`).
+- **Veredicto:** `CONFORME CON OBSERVACIONES (DOCUMENTAL)`.
+- **Aprobación del Director:** **R8 APROBADA CON OBSERVACIONES** (`TECHSTORE-UNIVERSAL-CATALOG-04-R8-DIRECTOR-APPROVAL-REGISTER.md`).
+- **Observaciones y riesgos NO DETERMINABLES:** mecanismo concreto de revocación y proveedor de identidad; entorno real, backups y PITR; estado de datos legados (requiere M0); ejecución de pruebas. No se declaran implementados ni probados los contratos documentales.
+- **Efecto:** R8 queda cerrada documentalmente; **M0–M7 siguen NO AUTORIZADAS**.
+
 ---
 
 ## 2. Agenda de la Sesión 1 lista para decisión
@@ -94,7 +106,8 @@ El revisor deberá verificar, como mínimo:
 **Objetivo:** resolver P1/P9/P10, P2/P3/P4, P8 y ratificar o rechazar PD-01/PD-02.  
 **Regla:** no se seleccionan ni resuelven opciones en nombre del Director. Las recomendaciones documentadas del ejecutor son **PROPUESTAS no aprobadas** y no se presentan como selección.  
 **Nota:** la autorización de M0 no forma parte de esta agenda y no debe presumirse; M0 sigue **NO AUTORIZADO**.  
-**Actualización de estado (2026-12-21) — trazabilidad:** el Director ya aprobó P1/P2/P3/P4/P8/P9/P10 y ratificó PD-01/PD-02 conforme a `TECHSTORE-UNIVERSAL-CATALOG-PD-01-PD-02-TECHNICAL-PRECISION-01.md` (registro en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7). La agenda y el análisis siguientes se conservan como antecedente de preparación; R8 sigue pendiente y M0–M7 no autorizadas.
+**Actualización de estado (2026-12-21) — trazabilidad:** el Director ya aprobó P1/P2/P3/P4/P8/P9/P10 y ratificó PD-01/PD-02 conforme a `TECHSTORE-UNIVERSAL-CATALOG-PD-01-PD-02-TECHNICAL-PRECISION-01.md` (registro en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7). La agenda y el análisis siguientes se conservan como antecedente de preparación; R8 sigue pendiente y M0–M7 no autorizadas.  
+**Actualización de estado (2026-12-23):** R8 fue **APROBADA CON OBSERVACIONES** por el Director conforme al informe independiente de Qwen. P1–P10 y PD-01/PD-02 no cambian; P5a/P5b/P5c/P6/P7/P11/P12 siguen pendientes; **M0–M7 no autorizadas**.
 
 ### 2.1 Orden propuesto de la sesión
 
@@ -220,6 +233,8 @@ El revisor deberá verificar, como mínimo:
 **Ninguna opción está preseleccionada como aprobada.** Todas las decisiones permanecen **PENDIENTES**. P5 se presenta separada en P5a/P5b/P5c.
 
 > **Actualización de estado (2026-12-21) — trazabilidad:** esta matriz conserva el estado al preparar el informe. Estado vigente registrado en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7: **P1, P2, P3, P4, P8, P9 y P10 APROBADAS**; **PD-01 y PD-02 RATIFICADAS** conforme a `TECHSTORE-UNIVERSAL-CATALOG-PD-01-PD-02-TECHNICAL-PRECISION-01.md`; **P5a, P5b, P5c, P6, P7, P11 y P12 PENDIENTES**; **R8 PENDIENTE**; **M0–M7 NO AUTORIZADAS**.
+>
+> **Actualización de estado (2026-12-23):** **R8 APROBADA CON OBSERVACIONES** por el Director conforme al informe independiente de Qwen; observaciones y riesgos **NO DETERMINABLES** pendientes de comprobación; **M0–M7 NO AUTORIZADAS**.
 
 | ID | Pregunta / decisión | Alternativas documentadas | Estado | Fase / dependencia |
 |---|---|---|---|---|
@@ -244,7 +259,7 @@ El revisor deberá verificar, como mínimo:
 
 **Estado de no aprobación al emitir el informe (histórico):** P1–P12 todas pendientes; PD-01/PD-02 pendientes de ratificación; M0–M7 no autorizadas; arquitectura en PROPUESTA, pendiente de verificación independiente R8 y aprobación del Director (E1 §18; E3 §F; E6 §E).
 
-**Estado vigente (2026-12-21):** **P1, P2, P3, P4, P8, P9 y P10: APROBADAS.** **PD-01 Y PD-02: RATIFICADAS POR DIRECCIÓN Y FORMALIZADAS DOCUMENTALMENTE.** **R8: PENDIENTE DE VERIFICACIÓN INDEPENDIENTE Y APROBACIÓN.** **M0–M7: NO AUTORIZADAS.** P5a/P5b/P5c, P6, P7, P11 y P12 siguen pendientes.
+**Estado vigente (2026-12-23):** **P1, P2, P3, P4, P8, P9 y P10: APROBADAS.** **PD-01 Y PD-02: RATIFICADAS POR DIRECCIÓN Y FORMALIZADAS DOCUMENTALMENTE.** **R8: APROBADA CON OBSERVACIONES POR EL DIRECTOR (VEREDICTO INDEPENDIENTE DE QWEN: CONFORME CON OBSERVACIONES, DOCUMENTAL).** **M0–M7: NO AUTORIZADAS.** P5a/P5b/P5c, P6, P7, P11 y P12 siguen pendientes.
 
 ---
 
@@ -299,16 +314,18 @@ Un informe único con:
 
 | Bloqueo | Estado | Acción necesaria |
 |---|---|---|
-| **Revisor independiente R8 no designado** | Bloquea verificación y aprobación R8 | Director designa revisor independiente; entregar paquete §1.2; registrar veredicto |
-| **R8 pendiente de verificación independiente y aprobación** | Bloquea cierre documental y aprobación R8 | Completar revisión independiente y aprobación expresa del Director |
-| **Decisiones del paquete mínimo pendientes** | P1/P9/P10, P2/P3/P4, P8, PD-01/PD-02 sin resolver | Celebrar Sesión 1 y registrar decisiones |
-| **M0 no autorizado** | No se puede ejecutar el dry-run | Tras R8 y decisiones, solicitar autorización expresa de M0 |
+| **Revisor independiente R8** | **Completado documentalmente (2026-12-23):** revisión independiente realizada por Qwen | Informe registrado en `TECHSTORE-UNIVERSAL-CATALOG-04-R8-QWEN-INDEPENDENT-AUDIT-REPORT.md` |
+| **R8** | **APROBADA CON OBSERVACIONES (2026-12-23)**; observaciones y riesgos NO DETERMINABLES pendientes de comprobación | Registro en `TECHSTORE-UNIVERSAL-CATALOG-04-R8-DIRECTOR-APPROVAL-REGISTER.md`; no autoriza M0–M7 |
+| **Decisiones del paquete mínimo** | **Resueltas documentalmente:** P1/P2/P3/P4/P8/P9/P10 aprobadas; PD-01/PD-02 ratificadas | Registro en `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7.1–§7.2 |
+| **M0 no autorizado** | No se puede ejecutar el dry-run | Solicitar autorización expresa e independiente de M0; no se presume por R8 ni por las decisiones ya registradas |
 | **Mecanismo de revocación R8 y proveedor de identidad NO DETERMINABLES** | Puede bloquear M4a e importación | Verificación técnica temprana con operación/seguridad; no rebajar el contrato ni inventar mecanismo (E1 §17.26) |
 | **Entorno real, backups y PITR NO DETERMINABLES** | Bloquea M6 y condiciona P8 | Verificar capacidades reales y decidir P8; M6 exige copia verificada |
 | **Acceso/insumos para M0 ampliado** | Pendiente de confirmar | Confirmar entorno autorizado, permisos de solo lectura y responsables de datos para cada bloque de §4.2 |
 | **P6/P11/P5a-P5c esperan datos** | Pendientes | Ejecutar M0 autorizado y, para P11, medir en M6/P11 |
 | **P7/P12 no bloquean el primer tramo** | Pendientes | P7: decidir antes de M4a si se quiere eliminación física; P12: reevaluar tras M6 |
 | **Dependencias de M4a (reservas globales, AC-43, R8)** | Pendientes | Inventariar en M0, planificar migración y verificar 0 atributos sin reserva / 0 duplicados antes de M4a |
+
+> **Actualización 2026-12-23:** los bloqueos de revisor independiente y aprobación R8, así como las decisiones del paquete mínimo P1–P10/PD-01/PD-02, quedan resueltos documentalmente conforme a `TECHSTORE-UNIVERSAL-CATALOG-DIRECTOR-DECISIONS-REVIEW-01.md` §7. **M0 sigue NO AUTORIZADO**; los riesgos técnicos **NO DETERMINABLES** (revocación, entorno real, backups, PITR, datos legados y pruebas) permanecen pendientes de comprobación en fases expresamente autorizadas. La aprobación de R8 no autoriza M0–M7.
 
 ---
 
@@ -323,4 +340,4 @@ Un informe único con:
 - La verificación independiente R8 y la Sesión 1 quedan **preparadas pero no ejecutadas**; M0 queda **preparado pero no autorizado ni ejecutado**.
 
 **Estado al emitirse (histórico):** FAST-TRACK EN MARCHA — PREPARACIÓN Y VERIFICACIÓN INDEPENDIENTE EN CURSO — PENDIENTE DE DECISIONES DEL DIRECTOR Y AUTORIZACIÓN DE M0.  
-**Estado vigente (2026-12-21):** **PD-01 Y PD-02: RATIFICADAS POR DIRECCIÓN Y FORMALIZADAS DOCUMENTALMENTE.** / **R8: PENDIENTE DE VERIFICACIÓN INDEPENDIENTE Y APROBACIÓN.** / **M0–M7: NO AUTORIZADAS.** P1/P2/P3/P4/P8/P9/P10 aprobadas; P5a/P5b/P5c, P6, P7, P11 y P12 pendientes.
+**Estado vigente (2026-12-23):** **PD-01 Y PD-02: RATIFICADAS POR DIRECCIÓN Y FORMALIZADAS DOCUMENTALMENTE.** / **R8: APROBADA CON OBSERVACIONES POR EL DIRECTOR (VEREDICTO INDEPENDIENTE DE QWEN: CONFORME CON OBSERVACIONES, DOCUMENTAL).** / **M0–M7: NO AUTORIZADAS.** P1/P2/P3/P4/P8/P9/P10 aprobadas; P5a/P5b/P5c, P6, P7, P11 y P12 pendientes.
